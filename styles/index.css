@@ -71,22 +71,22 @@ body {
 
 .bod {
     width: 75%;
-    
-    
-    margin-inline: auto;
-    
-    padding: 0px;
-    margin-top: 50px;
+    max-width: 1400px;
+    margin: 50px auto 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 .mainnav {
-    border-style:dashed;
+    width: 100%;
+    box-sizing: border-box;
+
+    border-style: dashed;
     border-color: rgba(43, 15, 81, 1);
     background: rgba(16, 9, 44, .75);
-    padding: 0px;
-    margin: 0px;
 
-    width: 1440px;
+    padding: 0;
+    margin: 0 0 8px 0;
 }
 
 p {
@@ -147,12 +147,18 @@ th, td {
     padding: 10px;
 }
 
+
 .container {
-    display: grid;
-    grid-template-columns: 1fr 3fr 1fr;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 8px;
+
     width: 100%;
-    padding-top: 10px;
-    padding: 5px;
+    max-width: 100%;
+    margin: 0 auto;
+
+    box-sizing: border-box;
 }
 
 .sbsLeft {
@@ -169,20 +175,24 @@ th, td {
     position: relative;
 }
 
+.bodL {
+    flex: 1;
+    min-width: 0;
+}
+
 .bodC {
-    width: 850px;
-    margin-inline: auto;
-    padding-inline: 10px;
+    flex: 3;
+    min-width: 0;
+    padding: 0 2px;
     box-sizing: border-box;
 }
 
-.bodL {
-    width: 288px;
+.bodR {
+    flex: 1;
+    min-width: 0;
 }
 
-.bodR {
-    width: 288px;
-}
+
 
 .np {
     text-align:center;
@@ -249,4 +259,8 @@ h4 {
 #statuscafe-content {
     font-size: small;
     margin: 0 1em 0.5em 1em;
+}
+
+img {
+    max-width: 100%;
 }
