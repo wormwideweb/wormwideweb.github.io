@@ -189,11 +189,12 @@ th, td {
 }
 
 a {
+    color: #FFFF00;
     text-decoration: none;
 }
 
 a:visited {
-    color: white;
+    color: #FFFF00;
     text-decoration: none;
 }
 
@@ -237,3 +238,15 @@ h4 {
     padding: 0px;
 }
 
+#statuscafe {
+    padding: .5em;
+}
+#statuscafe-username {
+    font-size: medium;
+    margin-bottom: .5em;
+    color: #FFFF00;
+}
+#statuscafe-content {
+    font-size: small;
+    margin: 0 1em 0.5em 1em;
+}
