@@ -85,7 +85,8 @@ body {
     background: rgba(16, 9, 44, .75);
     padding: 0px;
     margin: 0px;
-    width: 100%;
+
+    width: 1440px;
 }
 
 p {
@@ -175,8 +176,25 @@ th, td {
     box-sizing: border-box;
 }
 
+.bodL {
+    width: 288px;
+}
+
+.bodR {
+    width: 288px;
+}
+
 .np {
     text-align:center;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: white;
+    text-decoration: none;
 }
 
 a:hover {
@@ -218,3 +236,4 @@ h4 {
     border-color: rgba(43, 15, 81, 1);
     padding: 0px;
 }
+
