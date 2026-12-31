@@ -80,6 +80,7 @@ body {
 .mainnav {
     width: 100%;
     box-sizing: border-box;
+    position: relative;
 
     border-style: dashed;
     border-color: rgba(43, 15, 81, 1);
@@ -263,4 +264,5 @@ h4 {
 
 img {
     max-width: 100%;
+    height: auto;
 }
