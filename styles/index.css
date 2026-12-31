@@ -86,7 +86,7 @@ body {
     padding: 0px;
     margin: 0px;
 
-    width: 1440px;
+    width: 100%;
 }
 
 p {
@@ -170,19 +170,13 @@ th, td {
 }
 
 .bodC {
-    width: 850px;
+    width: 100%;
     margin-inline: auto;
     padding-inline: 10px;
     box-sizing: border-box;
 }
 
-.bodL {
-    width: 288px;
-}
 
-.bodR {
-    width: 288px;
-}
 
 .np {
     text-align:center;
