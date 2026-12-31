@@ -1,0 +1,220 @@
+@font-face {
+    font-family: 'Monocraft';
+    src: url('../fonts/Monocraft-ttf/Monocraft.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color: black;
+    background-image:url("../media/cry.png");
+    color: white;
+    text-align: center;
+
+    font-family: 'Monocraft', monospace;
+    font-size: 22px;
+    font-weight: normal;
+    padding: 0px;
+    outline: 0px;
+    margin: 0px;
+}
+
+.logo-container {
+    position: relative;
+    display: inline-block;
+}
+
+.logo {
+    padding-top:15px;
+    display: block;
+    width: 400px;
+    height: auto;
+    filter: drop-shadow(4px 5px 2px rgba(0, 0, 0, 0.7));
+}
+
+.splash-text {
+
+    position: absolute;
+
+    /* Position relative to the logo */
+    top: 75%;
+    right: -25%;
+
+    /* Minecraft-style appearance */
+    color: #FFFF00;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    /* Slight clockwise rotation */
+    transform: rotate(-15deg);
+
+    /* Black outline/shadow */
+    text-shadow:
+        2px 2px 0 #3F3F00,
+        -1px -1px 0 #3F3F00,
+        1px -1px 0 #3F3F00,
+        -1px 1px 0 #3F3F00;
+
+    /* Pulsing animation */
+    animation: splash-pulse 0.25s ease-in-out infinite alternate;
+}
+
+@keyframes splash-pulse {
+    from {
+        scale: 1;
+    }
+
+    to {
+        scale: 1.05;
+    }
+}
+
+.bod {
+    width: 75%;
+    
+    
+    margin-inline: auto;
+    
+    padding: 0px;
+    margin-top: 50px;
+}
+
+.mainnav {
+    border-style:dashed;
+    border-color: rgba(43, 15, 81, 1);
+    background: rgba(16, 9, 44, .75);
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+}
+
+p {
+    padding: 10px;
+    margin: 0px;
+    text-align: left;
+    font-size: medium;
+}
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    text-align: center;
+}
+
+tr {
+    width: 100%;
+    table-layout: fixed;
+    text-align: center;
+}
+
+th, td {
+    padding: 10px;
+    vertical-align: top;
+}
+
+.halo-card {
+    position: relative;
+    width: 100%;
+    border-style:dashed;
+    border-color: rgba(43, 15, 81, 1);
+    background: rgba(16, 9, 44, .75);
+    overflow: hidden;
+    cursor: none;
+    margin-inline: 5px;
+}
+
+#halo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.card-content {
+    position: relative;
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    border-style:dashed;
+    border-color: rgba(43, 15, 81, 1);
+    background: rgba(16, 9, 44, .75);
+    margin-inline: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    width: 100%;
+    padding-top: 10px;
+    padding: 5px;
+}
+
+.sbsLeft {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    width: 100%;
+    position: relative;
+}
+
+.sbsRight {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    width: 100%;
+    position: relative;
+}
+
+.bodC {
+    width: 850px;
+    margin-inline: auto;
+    padding-inline: 10px;
+    box-sizing: border-box;
+}
+
+.np {
+    text-align:center;
+}
+
+a:hover {
+    text-decoration:underline;
+    font-style: italic;
+    cursor:pointer;
+}
+
+a:active {
+    text-decoration:underline;
+    font-style: italic;
+    cursor:grabbing;
+    color:blueviolet;
+}
+
+li {
+    text-align: left;
+    font-size: medium;
+}
+
+.buttonshelf {
+    width: 100%;
+}
+
+h3 {
+    font-size: large;
+    margin: 0px;
+}
+
+h4 {
+    font-size: large;
+    text-align: left;
+    margin: 0px;
+}
+
+
+.news {
+    border: dotted;
+    border-color: rgba(43, 15, 81, 1);
+    padding: 0px;
+}
