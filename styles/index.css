@@ -145,6 +145,7 @@ th, td {
     background: rgba(16, 9, 44, .75);
     margin-top: 5px; 
     margin-bottom: 5px;
+    
 }
 
 
@@ -166,6 +167,7 @@ th, td {
     grid-template-columns: 2fr 1fr;
     width: 100%;
     position: relative;
+    gap: 10px;
 }
 
 .sbsRight {
@@ -173,6 +175,7 @@ th, td {
     grid-template-columns: 1fr 2fr;
     width: 100%;
     position: relative;
+    gap: 10px;
 }
 
 .bodL {
