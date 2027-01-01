@@ -33,29 +33,23 @@ body {
 }
 
 .splash-text {
-
     position: absolute;
 
-    /* Position relative to the logo */
     top: 75%;
     right: -25%;
 
-    /* Minecraft-style appearance */
     color: #FFFF00;
     text-transform: uppercase;
     white-space: nowrap;
 
-    /* Slight clockwise rotation */
     transform: rotate(-15deg);
 
-    /* Black outline/shadow */
     text-shadow:
         2px 2px 0 #3F3F00,
         -1px -1px 0 #3F3F00,
         1px -1px 0 #3F3F00,
         -1px 1px 0 #3F3F00;
 
-    /* Pulsing animation */
     animation: splash-pulse 0.25s ease-in-out infinite alternate;
 }
 

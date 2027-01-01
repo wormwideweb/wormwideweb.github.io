@@ -1,4 +1,4 @@
-
+// Hugely inspired by https://www.carmenansio.com/articles/halftone-in-the-browser/?ref=sidebar
 const card = document.querySelector(".halo-card");
 const canvas = document.querySelector("#halo");
 const ctx = canvas.getContext("2d");
